@@ -30,6 +30,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     "portfolio-ten-lovat-69.vercel.app",
+    "portfolio-qe3w.onrender.com",
     "localhost",
     "127.0.0.1",
 ]
