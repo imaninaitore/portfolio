@@ -56,9 +56,85 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="border-t border-green-900/50 mt-20 py-6 text-center text-gray-500">
-        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
-    </footer>
+    <!-- FOOTER -->
+<footer class="bg-black border-t border-green-900/50">
+
+    <div class="max-w-7xl mx-auto px-6 py-10">
+
+        <div class="flex flex-col md:flex-row
+                    items-center justify-between
+                    gap-6">
+
+            <!-- NAME / DESCRIPTION -->
+            <div class="text-center md:text-left">
+
+                <h2 class="text-xl font-bold text-white">
+                    Imani Naitore
+                </h2>
+
+                <p class="text-gray-500 text-sm mt-1">
+                    Mechatronics Engineering Student & Developer
+                </p>
+
+            </div>
+
+
+            <!-- FOOTER LINKS -->
+            <div class="flex items-center gap-6">
+
+                <a href="{% url 'home' %}"
+                   class="text-gray-400 hover:text-green-400
+                          text-sm transition duration-300">
+                    Home
+                </a>
+
+                <a href="{% url 'about' %}"
+                   class="text-gray-400 hover:text-green-400
+                          text-sm transition duration-300">
+                    About
+                </a>
+
+                <a href="{% url 'resume' %}"
+                   class="text-gray-400 hover:text-green-400
+                          text-sm transition duration-300">
+                    Resume
+                </a>
+
+                <a href="{% url 'contact' %}"
+                   class="text-gray-400 hover:text-green-400
+                          text-sm transition duration-300">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- DIVIDER -->
+
+        <div class="border-t border-green-900/30 my-6"></div>
+
+
+        <!-- BOTTOM -->
+
+        <div class="flex flex-col md:flex-row
+                    items-center justify-between
+                    gap-3">
+
+            <p class="text-gray-600 text-sm">
+                &copy; 2026 Imani Naitore. All rights reserved.
+            </p>
+
+            <p class="text-gray-600 text-sm">
+                Built with Django & Tailwind CSS
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
