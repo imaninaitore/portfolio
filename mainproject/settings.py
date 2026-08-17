@@ -26,7 +26,7 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')   # Directory for production
 SECRET_KEY = 'django-insecure-p7j+xz@jjf(k3b*$#ftz&m3wg16yu&=m-*(#pr-x*hipe^#rpz'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = [
     "portfolio-ten-lovat-69.vercel.app",
