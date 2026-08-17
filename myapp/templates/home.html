@@ -1,0 +1,186 @@
+
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block title %}Home | Imani Naitore{% endblock title %}
+
+
+{% block content %}
+
+<!-- =========================
+     HERO SECTION
+========================== -->
+
+<section
+    class="relative min-h-[calc(100vh-4rem)]
+           flex items-center
+           overflow-hidden
+           bg-black
+           bg-[url('/static/images/green-tech-waves.jpg')]
+           bg-cover
+           bg-center
+           bg-no-repeat">
+
+
+    <!-- =========================
+         DARK OVERLAY
+    ========================== -->
+
+    <div class="absolute inset-0
+                bg-black/30">
+    </div>
+
+
+    <!-- =========================
+         HERO CONTENT
+    ========================== -->
+
+    <div class="relative z-10
+                w-full max-w-7xl
+                mx-auto
+                px-6 md:px-12
+                py-20">
+
+
+        <div class="flex items-center
+                    gap-6 md:gap-8
+                    max-w-4xl">
+
+
+            <!-- =========================
+                 PROFILE IMAGE
+            ========================== -->
+
+            <div class="w-28 h-28
+                        md:w-36 md:h-36
+                        flex-shrink-0
+                        rounded-full
+                        overflow-hidden
+                        border-4 border-white
+                        bg-gray-900
+                        shadow-xl">
+
+                <img
+                    src="{% static 'images/profile.jpg' %}"
+                    alt="Imani Naitore"
+                    class="w-full h-full object-cover"
+                >
+
+            </div>
+
+
+            <!-- =========================
+                 TEXT
+            ========================== -->
+
+            <div>
+
+
+                <!-- NAME -->
+
+                <h1
+                    class="text-5xl
+                           md:text-6xl
+                           lg:text-7xl
+                           font-extrabold
+                           tracking-tight
+                           text-white
+                           leading-none">
+
+                    Imani Naitore
+
+                </h1>
+
+
+                <!-- ROLE -->
+
+                <h2
+                    class="mt-4
+                           text-lg
+                           md:text-xl
+                           lg:text-2xl
+                           font-medium
+                           text-green-400">
+
+                    Mechatronics Engineering Student & Developer
+
+                </h2>
+
+
+                <!-- DESCRIPTION -->
+
+                <p
+                    class="mt-4
+                           max-w-xl
+                           text-gray-300
+                           text-base
+                           md:text-lg
+                           leading-relaxed">
+
+                    Passionate about technology, software development,
+                    robotics, automation and engineering.
+
+                </p>
+
+
+                <!-- =========================
+                     BUTTONS
+                ========================== -->
+
+                <div
+                    class="mt-7
+                           flex flex-wrap
+                           gap-4">
+
+
+                    <!-- ABOUT BUTTON -->
+
+                    <a
+                        href="{% url 'about' %}"
+                        class="px-6 py-3
+                               rounded-md
+                               bg-green-700
+                               text-white
+                               font-semibold
+                               hover:bg-green-600
+                               hover:-translate-y-1
+                               transition
+                               duration-300">
+
+                        About Me
+
+                    </a>
+
+
+                    <!-- RESUME BUTTON -->
+
+                    <a
+                        href="{% url 'resume' %}"
+                        class="px-6 py-3
+                               rounded-md
+                               border
+                               border-green-500
+                               text-green-400
+                               font-semibold
+                               hover:bg-green-700
+                               hover:text-white
+                               hover:-translate-y-1
+                               transition
+                               duration-300">
+
+                        View Resume
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock content %}
